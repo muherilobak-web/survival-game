@@ -1,8 +1,8 @@
 # Pulau Bara
 
-![Pulau Bara](https://make.fun/badge/best-survival-game-20261130-2200.svg)
-![Peringkat](https://make.fun/badge/best-survival-game-20261130-2200/muherilobak-web/survival-game/rank.svg)
-![Hadiah](https://make.fun/badge/best-survival-game-20261130-2200/muherilobak-web/survival-game/reward.svg)
+[![Pulau Bara](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Peringkat](https://make.fun/badge/best-survival-game-20261130-2200/muherilobak-web/survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Hadiah](https://make.fun/badge/best-survival-game-20261130-2200/muherilobak-web/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
 Seorang penyintas kapal karam terdampar di Pulau Bara, pulau vulkanik kecil yang dikelilingi laut. Ia harus bertahan lima hari — mengumpulkan kayu, batu, serat, beri, dan ikan di siang hari, membangun api unggun dan tempat berlindung, mengusir serigala bayangan di malam hari, lalu menyalakan api sinyal di hari kelima supaya kapal penyelamat melihatnya. Semua gambar digambar oleh kode game sendiri di atas kanvas dan semua bunyi dibuat dengan WebAudio, tanpa aset luar.
 
